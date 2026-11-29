@@ -18,9 +18,9 @@ nav {
   border-radius: 10px;
 }
 
-.top {
+#top {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   max-width: 1500px;
   margin: auto;
@@ -36,7 +36,9 @@ nav {
 
 nav ul {
   display: flex;
-  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
   list-style: none;
   padding: 0;
   margin: 0;
