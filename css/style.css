@@ -170,7 +170,7 @@ legend{
     display: flex;
     flex-direction: column;
     gap: 6px;
-    margin-bottom: 0;
+    margin-bottom: 14px;
 
 }
 
@@ -190,7 +190,7 @@ input, select, textarea{
 
 .qty{
 
-    width: 60%;
+    width: 60pt;
 }
 
 
@@ -413,4 +413,4 @@ input, select, textarea{
 }
 
 
-
+img, video { max-width: 100%; height: auto; }
