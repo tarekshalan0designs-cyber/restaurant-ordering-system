@@ -10,6 +10,25 @@ body{
 
 }
 
+
+/*Top Logo*/
+
+.brand-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 0;
+}
+
+.logo {
+  color: #D4AF37;
+  font-size: 2rem;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: Georgia, serif;
+}
+
 /*Navbar*/
 
 nav {
@@ -24,14 +43,6 @@ nav {
   align-items: center;
   max-width: 1500px;
   margin: auto;
-}
-
-.logo {
-  color: #D4AF37;
-  font-size: 2rem;
-  font-weight: bold;
-  text-decoration: none; font-family: Georgia, serif;
-  padding: 10px 20px;
 }
 
 nav ul {
@@ -53,7 +64,6 @@ nav ul a {
   border-radius: 10px;
   transition: 0.3s;
 }
-
 
 nav ul a:hover,
 nav ul a.active {
