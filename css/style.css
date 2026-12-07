@@ -1,7 +1,13 @@
 
-/*General*/
+//GENERAL STYLES
 
-body{
+
+* {
+
+    box-sizing: border-box;
+}
+
+body {
 
     margin: 0;
     font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
@@ -10,102 +16,138 @@ body{
 
 }
 
+img, video {
 
-/*Top Logo*/
+    max-width: 100%;
+    height: auto;
+
+}
+
+
+
+//top logo
+
 
 .brand-header {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  padding: 15px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
 }
 
 .logo {
-  color: #D4AF37;
-  font-size: 2rem;
-  font-weight: bold;
-  text-decoration: none;
-  font-family: Georgia, serif;
+
+    color: #D4AF37;
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    font-family: Georgia, serif;
+
 }
 
-/*Navbar*/
 
-nav {
-  background-color: #3A3D2F;
-  padding: 20px 40px;
-  border-radius: 10px;
-}
+
+//navbar
+
 
 #top {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  max-width: 1500px;
-  margin: auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+
 }
 
+nav {
+
+    width: 100%;
+    background-color: #3A3D2F;
+    padding: 14px 20px;
+    border-radius: 10px;
+
+}
+
+
 nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
+
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
 }
 
 nav ul a {
-  color: #F7F3E9;
-  text-decoration: none;
-  font-size: 1rem;
-  padding: 15px 15px;
-  display: block;
-  border-radius: 10px;
-  transition: 0.3s;
+
+    display: block;
+    color: #F7F3E9;
+    text-decoration: none;
+    font-size: 0.95rem;
+    padding: 12px 10px;
+    border-radius: 10px;
+    white-space: nowrap;
+    transition: 0.3s;
+
 }
 
 nav ul a:hover,
 nav ul a.active {
-  color: #D4AF37;
-  background-color: #171717;
+
+    color: #D4AF37;
+    background-color: #171717;
+
 }
 
 
 
-/*Headings*/
+//headings
 
-h1,h2,h3{
 
-    font-family: Georgia, 'Times New Roman', serif; 
+h1, h2, h3 {
+
+    font-family: Georgia, 'Times New Roman', serif;
     color: #3A3D2F;
 
 }
 
-h1{
+h1 {
+
     font-size: 220%;
+
 }
 
-h2{
+h2 {
+
     font-size: 170%;
     border-bottom: 3px solid #D4AF37;
     padding-bottom: 5px;
+
 }
 
 
-/*Links*/
+
+//tables
 
 
 
-/*Table*/
+table {
 
-table{
     width: 100%;
     border-collapse: collapse;
+    background-color: white;
+
 }
 
-caption{
+caption {
 
     font-weight: bold;
     padding: 10px;
@@ -113,7 +155,7 @@ caption{
 
 }
 
-th,td{
+th, td {
 
     padding: 8px 12px;
     border: 1px solid #A89B87;
@@ -121,52 +163,47 @@ th,td{
 
 }
 
-th{
+th {
 
     background-color: #3A3D2F;
     color: #F7F3E9;
 
 }
 
-tr:hover { 
+tr:hover {
 
-    background-color: #F7F3E9;
+    background-color: #EFE8D8;
+
 }
 
 
-/*Forms*/
+//forms
 
+form {
 
-#splitter .field {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  margin-bottom: 0;
-}
-
-
-form{
     padding: 20px;
+    background-color: white;
+    border: 1px solid #A89B87;
+
 }
 
+fieldset {
 
-fieldset{
-    
     border: 2px solid #D4AF37;
     margin-bottom: 20px;
     padding: 14px;
 
 }
 
+legend {
 
-legend{
     font-weight: bold;
     color: #3A3D2F;
     padding: 0 8px;
+
 }
 
-
-.field{
+.field {
 
     display: flex;
     flex-direction: column;
@@ -175,142 +212,111 @@ legend{
 
 }
 
-input, select, textarea{
+#splitter .field {
 
-    
-    
-    padding: 6px;
-    border: 2px solid #A89B87; ;
+    margin-bottom: 0;
 
 }
 
-.wide{
+input, select, textarea {
+
+    padding: 6px;
+    border: 2px solid #A89B87;
+
+}
+
+
+.wide {
 
     width: 70%;
+    max-width: 100%;
 
 }
 
 
-.qty{
+.qty {
 
-    width: 60pt;;
+    width: 80px;
+    max-width: 100%;
+
 }
 
 
+//footer
 
-
-/*Footer*/
-
-
-.footer{
-
+.footer {
     background-color: #171717;
     color: #F7F3E9;
     text-align: center;
     padding: 20px;
-
 }
 
-.footer a { color: #D4AF37; }
+.footer a {
+    color: #D4AF37;
+}
 
 
+//hero section
 
-/*Hero section*/
-
-.hero{
-
+.hero {
     border: 5px solid #D4AF37;
     background-color: #171717;
     color: #F7F3E9;
     padding: 30px;
     text-align: center;
-
-
 }
 
-
-.hero h1{
-
+.hero h1 {
     color: #D4AF37;
     margin-top: 0;
-
 }
 
-
-.hero p{
-
+.hero p {
     font-size: 110%;
-
-
 }
-
 
 .hero img {
-  width: 100%;           
-  max-height: 400px;     
-  object-fit: cover;     
-  display: block;        
-  margin-top: 20px;      
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    display: block;
+    margin-top: 20px;
 }
 
 
+//page layout
 
-/*layout*/
-
-#content{
-
+#content {
     max-width: 1000px;
     margin: 0 auto;
     padding: 20px;
-
-
 }
 
-.section{
-
+.section {
     margin-bottom: 30px;
-
-
 }
 
-/*Cards*/
 
-.card{
+// cards
 
+.card {
     display: inline-block;
     vertical-align: top;
     width: 280px;
+    max-width: 100%;
     margin: 8px;
     padding: 12px;
-
-}
-
-
-.card h3{
-
-    margin-top: 0;
-
-}
-
-
-.card, form, table {
-
     background-color: white;
-
-}
-
-.card , form{
-
     border: 1px solid #A89B87;
-
-
 }
 
+.card h3 {
+    margin-top: 0;
+}
 
-/*Buttons*/
+// buttons
 
-.btn{
-
+.btn {
     display: inline-block;
     background-color: #D4AF37;
     color: #171717;
@@ -319,101 +325,155 @@ input, select, textarea{
     text-align: center;
     border: 2px solid #D4AF37;
     font-weight: bold;
-
+    cursor: pointer;
 }
 
-
-.btn:hover{
-
+.btn:hover {
     background-color: #171717;
     color: #D4AF37;
-
 }
 
-
-.secondary{
-
+.secondary {
     background-color: #3A3D2F;
     color: #D4AF37;
-
 }
 
-.secondary:hover{
-
+.secondary:hover {
     background-color: #D4AF37;
     color: #3A3D2F;
-
 }
 
-
-.reset{
-
+.reset {
     background-color: #A89B87;
     color: #171717;
     border-color: #A89B87;
-
 }
 
-
-.reset:hover{
-
-
+.reset:hover {
     background-color: #171717;
     color: #F7F3E9;
 }
 
+//text elements
 
-
-/*Blocks of texts*/
-.quote{
-
-    border-left: 5px solid #D4AF37 ;
+.quote {
+    border-left: 5px solid #D4AF37;
     padding-left: 12px;
-
 }
 
-.who{
-
-
+.who {
     font-size: 90%;
     color: #3A3D2F;
-
 }
 
-
-.toc{
-
+.toc {
     padding: 10px 20px;
     background-color: white;
     border: 1px solid #A89B87;
 }
 
-
-.note{
-
+.note {
     background-color: white;
     border-left: 5px solid #D4AF37;
     padding: 10px 14px;
-
 }
 
-
-.price{
-
+.price {
     color: #3A3D2F;
     font-weight: bold;
-
-}
-
-/*order report and bill result*/
-#report, #splitResult { 
-    background-color: #F7F3E9; 
-    border: 2px solid #D4AF37; 
-    padding: 14px; }
-
-#report { 
-    font-family: "Courier New", monospace; 
 }
 
 
-img, video { max-width: 100%; height: auto; }
+//report and bill result
+
+#report, #splitResult {
+
+    background-color: #F7F3E9;
+    border: 2px solid #D4AF37;
+    padding: 14px;
+
+}
+
+#report {
+
+    font-family: "Courier New", monospace;
+    width: 100%;
+
+}
+
+
+// responsive design
+
+
+
+// tablets
+
+@media screen and (max-width: 1000px) {
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    nav ul a {
+        padding: 10px 8px;
+        font-size: 0.9rem;
+    }
+
+}
+
+
+// mobile
+
+@media screen and (max-width: 600px) {
+
+    h1 {
+        font-size: 180%;
+    }
+
+    h2 {
+        font-size: 150%;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    nav ul a {
+        text-align: center;
+        padding: 10px 5px;
+        white-space: normal;
+    }
+
+    #content {
+        padding: 12px;
+    }
+
+    .hero {
+        padding: 18px;
+    }
+
+    .card {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .wide {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 6px 8px;
+    }
+
+    form {
+        padding: 14px;
+    }
+
+}
