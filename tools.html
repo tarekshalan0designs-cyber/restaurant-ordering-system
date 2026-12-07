@@ -1,17 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+  
 <head>
+  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Velora - fresh Mediterranean-style food, dine in, pick up or delivery.">
   <title>Interactive Tools | Velora</title>
   <link rel="stylesheet" href="css/style.css">
+  
 </head>
+  
 <body>
-  <header class="brand-header">
+  
+    <header class="brand-header">
+      
     <img src="images/velora.svg" alt="Velora logo" width="44" height="44">
     <a href="index.html" class="logo">VELORA</a>
-</header>
+      
+    </header>
 
 <nav>
     <div id="top">
@@ -34,17 +41,22 @@
     <h1>Interactive Tools &amp; Activities</h1>
 
     <div class="section" id="splitter">
+      
       <h2>Bill splitter</h2>
       <p>Eating with friends? Enter the bill and we will split it for you.</p>
+      
       <form action="#" method="post">
+        
         <div class="field" >
           Total bill (JOD):<br>
           <input type="number" id="bill" name="bill" min="1" max="1000" step="0.01">
         </div>
+        
         <div class="field" >
           Number of people:<br>
           <input type="number" id="people" name="people" min="1" max="20">
         </div>
+        
         <div class="field" >
           Tip:<br>
           <select id="tip" name="tip">
@@ -54,15 +66,22 @@
             <option value="15">15%</option>
           </select>
         </div>
+        
         <p>
           <input class="btn" type="submit" value="Split the bill">
           <input class="btn reset" type="reset" value="Reset">
         </p>
+        
       </form>
+      
     </div>
+    
 
+    
     <div  class="section" id="tutorial">
+      
       <h2>How to order (tutorial)</h2>
+      
       <ol>
         <li>Open the <a href="order.html">Order Online</a> page.</li>
         <li>Fill in your name, phone and email.</li>
@@ -70,22 +89,25 @@
         <li>Pick pick-up, dine-in or delivery.</li>
         <li>Press <strong>Submit order</strong> to send your order.</li>
       </ol>
+      
     </div>
 
-    <div  class="section" id="media">
-      <h2>Watch &amp; listen</h2>
-      <h3>Kitchen video</h3>
-      <video controls width="640" height="360">
-        <source src="media/recipe.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-      </video>
-      <h3>Relaxing dinner music</h3>
-      <audio controls>
-        <source src="media/ambience.mp3" type="audio/mpeg">
-        Your browser does not support the audio tag.
-      </audio>
-    </div>
-  </div>
+
+    
+   <div class="section" id="audio">
+
+    <h2>Listen</h2>
+
+    <p>Enjoy some relaxing dinner ambience.</p>
+
+    <audio controls preload="none">
+        <source src="images/ambience.mp3" type="audio/mpeg">
+        Your browser does not support HTML audio.
+    </audio>
+
+</div>
+
+    
 
   
   <div class="footer">
