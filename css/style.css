@@ -151,7 +151,7 @@ form{
 
 
 fieldset{
-
+    min-width: 0;
     border: 2px solid #D4AF37;
     margin-bottom: 20px;
     padding: 14px;
@@ -177,6 +177,8 @@ legend{
 
 input, select, textarea{
 
+    font-size: 16px;
+    max-width: 100%;
     padding: 6px;
     border: 2px solid #A89B87; ;
 
@@ -184,14 +186,14 @@ input, select, textarea{
 
 .wide{
 
-    width: 70%;
+    width: 100%;
 
 }
 
 
 .qty{
 
-    width: 60pt;
+    width: 4rem;;
 }
 
 
