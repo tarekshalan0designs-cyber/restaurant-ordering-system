@@ -257,6 +257,22 @@ input, select, textarea {
 }
 
 
+
+.choice {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 5px 0;
+}
+
+.choice input[type="radio"],
+.choice input[type="checkbox"] {
+    width: auto;
+    padding: 0;
+    margin: 0;
+    border: none;
+}
+
 /*footer*/
 
 .footer {
