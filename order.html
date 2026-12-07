@@ -82,19 +82,54 @@
         </tr>
         </table>
 
-        <p><strong>Extras (optional)</strong></p>
-        <input type="checkbox" name="extras" value="Extra sauce"> Extra sauce (+0.50 JOD)<br>
-        <input type="checkbox" name="extras" value="Soft drink"> Soft drink (+1.00 JOD)<br>
-        <input type="checkbox" name="extras" value="Dessert"> Dessert (+2.50 JOD)
+      <div class="field">
+
+    <strong>Extras (optional)</strong>
+
+    <div class="choice">
+        <input type="checkbox" name="extras" value="Extra sauce">
+        Extra sauce (+0.50 JOD)
+    </div>
+
+    <div class="choice">
+        <input type="checkbox" name="extras" value="Soft drink">
+        Soft drink (+1.00 JOD)
+    </div>
+
+    <div class="choice">
+        <input type="checkbox" name="extras" value="Dessert">
+        Dessert (+2.50 JOD)
+    </div>
+
+</div>
+
+
+
+        
       </fieldset>
 
       <fieldset>
         <legend>3. How do you want it?</legend>
-        <div class="field" >
-          <input type="radio" name="orderType" value="pickup"> Pick up (free)<br>
-          <input type="radio" name="orderType" value="dine"> Dine in (free)<br>
-          <input type="radio" name="orderType" value="delivery"> Delivery (+2.00 JOD)
-        </div>
+        
+        <div class="field">
+
+    <div class="choice">
+        <input type="radio" name="orderType" value="pickup">
+        Pick up (free)
+    </div>
+
+    <div class="choice">
+        <input type="radio" name="orderType" value="dine">
+        Dine in (free)
+    </div>
+
+    <div class="choice">
+        <input type="radio" name="orderType" value="delivery">
+        Delivery (+2.00 JOD)
+    </div>
+
+</div>
+        
         <div class="field" >
           Date:<br>
           <input type="date" id="date" name="date">
@@ -138,9 +173,10 @@
         </div>
       </fieldset>
 
-      <div class="field" >
-        <input type="checkbox" id="agree" name="agree" value="yes"> I confirm my details are correct.
-      </div>
+      <div class="choice">
+    <input type="checkbox" id="agree" name="agree" value="yes">
+    I confirm my details are correct.
+    </div>
 
       <p>
         <input  class="btn" type="submit" value="Submit order">
