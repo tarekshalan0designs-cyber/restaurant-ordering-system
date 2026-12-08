@@ -116,77 +116,66 @@
       <h2>Send us a message</h2>
 
       <form action="#" method="post">
+  <fieldset>
+    <legend>1. Your details</legend>
 
-        <fieldset>
+    <div class="field">
+      Name:<br>
+      <input type="text" id="name" name="name">
+    </div>
 
-          <legend>Your message</legend>
+    <div class="field">
+      Email:<br>
+      <input type="email" id="email" name="email">
+    </div>
+  </fieldset>
 
-          <p>
-            <label for="name">Name:</label><br>
-            <input type="text" id="name" name="name">
-          </p>
+  <fieldset>
+    <legend>2. Your message</legend>
 
-          <p>
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email">
-          </p>
+    <div class="field">
+      Subject:<br>
+      <select id="subject" name="subject">
+        <option value="question">Question</option>
+        <option value="booking">Table booking</option>
+        <option value="feedback">Feedback</option>
+      </select>
+    </div>
 
-          <p>
-            <label for="subject">Subject:</label><br>
-            <select id="subject" name="subject">
-              <option value="question">Question</option>
-              <option value="booking">Table booking</option>
-              <option value="feedback">Feedback</option>
-            </select>
-          </p>
+    <div class="field">
+      <strong>How would you like us to reply?</strong>
+      <div class="choice">
+        <input type="radio" id="reply-email" name="reply" value="email"> Email
+      </div>
+      <div class="choice">
+        <input type="radio" id="reply-phone" name="reply" value="phone"> Phone
+      </div>
+    </div>
 
-          <p>How would you like us to reply?</p>
+    <div class="field">
+      <strong>What is this about? (choose any)</strong>
+      <div class="choice">
+        <input type="checkbox" id="about-food" name="about" value="food"> Food
+      </div>
+      <div class="choice">
+        <input type="checkbox" id="about-service" name="about" value="service"> Service
+      </div>
+      <div class="choice">
+        <input type="checkbox" id="about-other" name="about" value="other"> Other
+      </div>
+    </div>
 
-          <div class="choice">
-          <input type="radio" id="reply-email"
-           name="reply" value="email">
-          <label for="reply-email">Email</label>
-          </div>
+    <div class="field">
+      Message:<br>
+      <textarea id="msg" name="msg" rows="5" cols="40"></textarea>
+    </div>
+  </fieldset>
 
-<div class="choice">
-    <input type="radio" id="reply-phone"
-           name="reply" value="phone">
-    <label for="reply-phone">Phone</label>
-</div>
-
-          <p>What is this about? (choose any)</p>
-
-<div class="choice">
-    <input type="checkbox" id="about-food"
-           name="about" value="food">
-    <label for="about-food">Food</label>
-</div>
-
-<div class="choice">
-    <input type="checkbox" id="about-service"
-           name="about" value="service">
-    <label for="about-service">Service</label>
-</div>
-
-<div class="choice">
-    <input type="checkbox" id="about-other"
-           name="about" value="other">
-    <label for="about-other">Other</label>
-</div>
-
-          <p>
-            <label for="msg">Message:</label><br>
-            <textarea id="msg" name="msg" rows="5" cols="40"></textarea>
-          </p>
-
-          <p>
-            <input type="submit" value="Send">
-            <input type="reset" value="Clear">
-          </p>
-
-        </fieldset>
-
-      </form>
+  <p>
+    <input class="btn" type="submit" value="Send">
+    <input class="btn reset" type="reset" value="Clear">
+  </p>
+</form>
 
     </div>
 
