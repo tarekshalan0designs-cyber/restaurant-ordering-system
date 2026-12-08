@@ -289,6 +289,11 @@ input, select, textarea {
 
 /*hero section*/
 
+.hero .btn {
+    margin: 6px;
+    min-width: 165px;
+}
+
 .hero {
     border: 5px solid #D4AF37;
     background-color: #171717;
@@ -488,6 +493,13 @@ input, select, textarea {
 /* mobile */
 
 @media screen and (max-width: 600px) {
+
+
+    .hero .btn {
+        display: block;
+        width: 85%;
+        margin: 10px auto;
+    }
 
     h1 {
         font-size: 180%;
